@@ -24,15 +24,15 @@ Niveau affiché après une boucle
 
 Etage : 5 m → 1 étage
 	
-Building / Tour → Employé
-Metro / égout → Gilet Jaune
-Fossiles → Indiana Jones
-Grottes / Cristaux → Mineur
-Magma → Bonhomme en protection
-Enfer → Lucifer
-Ecran Noir → M noir
-Planète → Alien
-Espace → Astronaute
-Paradis → Ange
+- Building / Tour → Employé
+- Metro / égout → Gilet Jaune
+- Fossiles → Indiana Jones
+- Grottes / Cristaux → Mineur
+- Magma → Bonhomme en protection
+- Enfer → Lucifer
+- Ecran Noir → M noir
+- Planète → Alien
+- Espace → Astronaute
+- Paradis → Ange
 
 Boucle → 10 étages / 50 mètres
